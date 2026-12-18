@@ -280,6 +280,15 @@ landscape:
             logo: axel_egger_advisory_gmbh_member.svg
             description: Axel Egger Advisory provides consulting, software, and AI-driven solutions for businesses to ensure the secure processing of sensitive data, emphasizing the necessity of data security in today's digital landscape.
           - item:
+            name: B1 Systems GmbH (member)
+            homepage_url: https://b1-systems.de/
+            logo: b1_systems_gmbh_member.svg
+            description: B1 Systems supports companies and authorities in setting up their IT securely, sustainably, and independently – from conception through implementation to reliable operation. Since 2004, we have been supporting our clients with open-source expertise, consulting, training, and long-term support on the path to greater digital sovereignty.
+            crunchbase: https://www.crunchbase.com/organization/b1-systems-gmbh
+            twitter: https://twitter.com/b1systems
+            extra:
+              linkedin_url: https://www.linkedin.com/company/b1systems
+          - item:
             name: Balena Ltd. (member)
             homepage_url: https://balena.io/
             logo: balena_ltd_member.svg
@@ -436,6 +445,11 @@ landscape:
             twitter: https://twitter.com/DSR_corporation
             extra:
               linkedin_url: https://www.linkedin.com/company/dsr-corporation
+          - item:
+            name: DEED Consulting (member)
+            homepage_url: https://deedcon.de/
+            logo: deed_consulting_member.svg
+            description: DEED Consulting GmbH offers IT consulting, solutions, and partnership services, guiding clients through projects with expertise in software development, AI, and document management for competitive advantages.
           - item:
             name: Deutsche Telekom AG (member)
             homepage_url: https://telekom.com/
@@ -1629,6 +1643,15 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/global-legal-entity-identifier-foundation-gleif-
           - item:
+            name: GRADIANT (member)
+            homepage_url: https://gradiant.org/
+            logo: gradiant_member.svg
+            description: Gradiant, Centro Tecnológico de Telecomunicaciones de Galicia. Innovación en TIC para mejorar la competitividad de las empresas de cara al mercado.
+            crunchbase: https://www.crunchbase.com/organization/gradiant
+            twitter: https://twitter.com/Gradiant
+            extra:
+              linkedin_url: https://www.linkedin.com/company/gradiant
+          - item:
             name: GrUSP - ASSOCIAZIONE GRUPPO UTENTI E SVILUPPATORI PHP ITALIANI (member)
             homepage_url: https://grusp.org/
             logo: grusp_associazione_gruppo_utenti_e_sviluppatori_php_italiani_member.svg
@@ -1884,7 +1907,7 @@ landscape:
         items:
           - item:
             name: Adaptive Cloud Agent - Python (ACA-Py)
-            homepage_url: https://github.com/openwallet-foundation/acapy
+            homepage_url: https://www.aca-py.org/
             logo: adaptive_cloud_agent_python_aca_py.svg
             description: Adaptive Cloud Agent - Python (ACA-Py) (Aries Cloud Agent Python) is an open-source framework designed to facilitate the creation, management, and utilization of decentralized digital identities. Adaptive Cloud Agent - Python (ACA-Py) enables secure, interoperable communication between entities using decentralized identifiers (DIDs) and verifiable credentials, adhering to standards such as DIDComm, OpenID4VCs and the W3C Verifiable Credentials.
             second_path:
@@ -2195,7 +2218,7 @@ landscape:
               - repo_url: https://github.com/energnn/pypowsybl-to-energnn
           - item:
             name: EUDIPLO
-            homepage_url: https://github.com/EUDIPLO
+            homepage_url: https://eudiplo.dev/
             logo: eudiplo.svg
             description: |-
               Organizations joining the EUDI Wallet ecosystem face a tough choice: patch together protocol libraries that may not exist for their stack, or rely on proprietary solutions that risk vendor lock-in.
@@ -2328,11 +2351,11 @@ landscape:
               annotations:
                 project_org: https://github.com/cloudoperators
             additional_repos:
+              - repo_url: https://github.com/cloudoperators/greenhouse-helm
+              - repo_url: https://github.com/cloudoperators/greenhouse-mcp
               - repo_url: https://github.com/cloudoperators/greenhouse-extensions
-              - repo_url: https://github.com/cloudoperators/juno
-              - repo_url: https://github.com/cloudoperators/heureka
+              - repo_url: https://github.com/cloudoperators/rootstock
               - repo_url: https://github.com/cloudoperators/shoot-grafter
-              - repo_url: https://github.com/cloudoperators/repo-guard
           - item:
             name: Hyperledger Identus
             homepage_url: https://www.hyperledger.org/projects/identus
@@ -2523,6 +2546,31 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfdDpLJWXdO5kJMWz2
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/multi-format-vc-for-ios/multi-format-vc-for-ios_Charter.pdf?v=1778005611931
+          - item:
+            name: Multipaz
+            homepage_url: https://multipaz.org/
+            logo: multipaz.svg
+            description: The mission of the Project is to develop libraries and reference applications for working with real-world identity.
+            second_path:
+              - Project Group / LF Decentralized Trust
+              - Technology Sector / Cross-Technology
+            repo_url: https://github.com/Multipaz/governance
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2025-03-07'
+              dev_stats_url: https://insights.linuxfoundation.org/project/mdoc
+              lfx_slug: mdoc
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/mdoc
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001MtdL1QAJ
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/mdoc/mdoc_Charter.pdf?v=1797371360442
+              annotations:
+                project_org: https://github.com/Multipaz
+            additional_repos: []
           - item:
             name: NeoNephos Foundation
             homepage_url: https://neonephos.org/
@@ -2778,7 +2826,7 @@ landscape:
               annotations:
                 project_org: https://github.com/powsybl
             additional_repos:
-              - repo_url: https://github.com/powsybl/powsybl-open-loadflow
+              - repo_url: https://github.com/powsybl/powsybl-network-analysis
               - repo_url: https://github.com/powsybl/powsybl-diagram
               - repo_url: https://github.com/powsybl/pypowsybl
               - repo_url: https://github.com/powsybl/powsybl-open-rao
@@ -2891,6 +2939,29 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfMbpw44DkWR4mPj2n
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/sd-jwt-rust/sd-jwt-rust_Charter.pdf?v=1779832384437
+          - item:
+            name: SEAPATH
+            homepage_url: https://www.lfenergy.org/projects/seapath/
+            logo: seapath.svg
+            description: The mission of the Project is to develop a “reference design” and “industrial grade” open source real-time platform that can run virtualized automation and protection applications.
+            second_path:
+              - Project Group / LF Energy (LFE)
+              - Technology Sector / Cloud, Containers & Virtualization
+              - Technology Sector / System Engineering
+            repo_url: https://github.com/seapath/ansible
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-06-11'
+              dev_stats_url: https://insights.linuxfoundation.org/project/seapath1
+              lfx_slug: seapath1
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath1
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfhXkEEoydG1naLXYT
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/seapath1/seapath1_Charter.pdf?v=1797557405213
           - item:
             name: Servo Project
             homepage_url: https://servo.org/
